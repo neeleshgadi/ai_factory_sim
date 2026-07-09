@@ -4,6 +4,10 @@ AI Operating System for Self-Optimizing Factories
 
 This repository is a one-shot AI generation test using **gpt-5.6-terra ultra fast**. I gave the model a single prompt and generated a complete standalone HTML/CSS/JavaScript simulation in one pass.
 
+## Live Demo
+
+[Open Factory Autopilot](https://neeleshgadi.github.io/ai_factory_sim/)
+
 ## Preview
 
 ![Factory Autopilot dashboard preview](assets/factory-autopilot-preview.png)
