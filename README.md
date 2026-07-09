@@ -4,6 +4,14 @@ AI Operating System for Self-Optimizing Factories
 
 This repository is a one-shot AI generation test using **gpt-5.6-terra ultra fast**. I gave the model a single prompt and generated a complete standalone HTML/CSS/JavaScript simulation in one pass.
 
+## Preview
+
+![Factory Autopilot dashboard preview](assets/factory-autopilot-preview.png)
+
+## Demo GIF
+
+![Factory Autopilot animated demo](assets/factory-autopilot-demo.gif)
+
 ## What This Is
 
 Factory Autopilot is a futuristic smart factory dashboard demo. It simulates an AI operating system monitoring production, predicting faults, optimizing factory performance, and showing live industrial metrics.
