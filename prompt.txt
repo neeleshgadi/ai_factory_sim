@@ -1,0 +1,184 @@
+You are an expert frontend engineer and product designer. Build a polished, futuristic AI Factory Autopilot Simulation as a standalone web app.
+Goal:
+Create a visually impressive HTML/CSS/JavaScript simulation that shows how an AI operating system monitors, predicts, and optimizes a smart factory. This is not a real backend project. It should feel like a live industrial AI dashboard/demo that I can open in a browser.
+Tech requirements:
+* Use only HTML, CSS, and vanilla JavaScript.
+* Create a single index.html file with embedded CSS and JS.
+* No React, no TypeScript, no build tools.
+* No backend.
+* No external paid APIs.
+* It should run by simply opening index.html in the browser.
+* Use clean, readable, well-commented code.
+* Make it responsive for desktop and laptop screens.
+Visual style:
+* Dark futuristic industrial dashboard.
+* Use a cyber/AI factory look: dark background, glowing borders, subtle animations, cards, charts, machines, conveyor belts.
+* Make it look like a product demo for a serious industrial AI startup.
+* Use colors like dark navy, black, electric blue, green, amber, and red for alerts.
+* Add smooth animations, hover effects, blinking status lights, and moving conveyor parts.
+* The UI should look premium, not like a basic school project.
+App title:
+Factory Autopilot
+Subtitle:
+AI Operating System for Self-Optimizing Factories
+Main layout:
+Create a dashboard with these sections:
+1. Top navigation/header
+* Logo/name: Factory Autopilot
+* Live clock
+* Factory status: “Autonomous Monitoring Active”
+* AI confidence percentage
+* Simulation speed selector: 1x, 2x, 5x
+* Button: “Inject Random Fault”
+* Button: “Run AI Optimization”
+2. KPI cards
+Show live changing metrics:
+* Production Output: units/hour
+* Machine Uptime: %
+* Defect Rate: %
+* Energy Usage: kWh
+* Downtime Cost: ?
+* AI Savings Today: ?
+These values should update every few seconds with realistic random changes.
+3. Factory floor simulation
+Create a visual animated factory floor:
+* 5 machines arranged in a production line:
+o Raw Material Feeder
+o CNC / Processing Unit
+o Quality Vision Scanner
+o Packaging Machine
+o Dispatch Conveyor
+* Each machine should have:
+o name
+o status light: green/yellow/red
+o temperature
+o vibration
+o load percentage
+o health score
+* Add an animated conveyor belt moving between machines.
+* Add small boxes/products moving on the conveyor.
+* If a machine has a fault, make it pulse red and slow the conveyor.
+4. AI supervisor panel
+This should show AI-generated recommendations such as:
+* “Packaging Machine vibration rising. Schedule maintenance within 4 hours.”
+* “Defect rate increased after Machine 2 temperature crossed threshold.”
+* “Energy peak detected. Shift non-critical load by 20 minutes.”
+* “Spare part replacement predicted in 3 days.”
+* “Output bottleneck detected at Quality Vision Scanner.”
+* “AI optimization reduced downtime risk by 12%.”
+Recommendations should appear dynamically in a scrolling log.
+5. Predictive maintenance section
+Create a table/card list of machines with:
+* Machine name
+* Health %
+* Failure risk: Low / Medium / High
+* Predicted failure time
+* Suggested action
+* Estimated downtime avoided
+* Priority badge
+Make this data update based on the simulation.
+6. Quality inspection module
+Show a mini panel:
+* Products scanned
+* Accepted
+* Rejected
+* Defect types:
+o Missing label
+o Broken seal
+o Bad print
+o Wrong barcode
+* Add a simple animated “camera scanner” line moving over boxes.
+* Show fake detection events in real time.
+* Defective products should be shown in red or moved to a reject lane.
+7. Energy optimization module
+Show:
+* Current load
+* Peak demand warning
+* Solar/battery contribution
+* AI recommendation
+* Estimated energy cost saved
+Use simple animated bars or mini charts made with CSS/JS.
+8. Event timeline
+Create a live event feed with timestamps:
+Examples:
+* “10:42:14 — Machine 3 temperature normalized”
+* “10:42:30 — AI detected vibration anomaly”
+* “10:43:01 — 4 defective units rejected”
+* “10:43:21 — Energy optimization applied”
+* “10:44:05 — Maintenance risk reduced”
+Events should be generated automatically.
+9. Control panel
+Add manual controls:
+* Start / Pause simulation
+* Reset factory
+* Inject fault into each machine individually
+* Repair selected machine
+* Toggle AI mode ON/OFF
+* Toggle energy optimization ON/OFF
+* Toggle quality inspection ON/OFF
+When AI mode is ON:
+* The system should automatically detect faults and recommend fixes.
+* Sometimes it should auto-optimize and improve metrics.
+When AI mode is OFF:
+* Faults should increase downtime and reduce output until the user repairs them.
+Simulation behavior:
+* Every few seconds, randomly change metrics.
+* Machines should slowly degrade over time.
+* If health goes below certain thresholds:
+o 70% = warning
+o 50% = high risk
+o 30% = fault
+* Faults should affect production output, defect rate, downtime cost, and energy usage.
+* AI optimization should improve output, reduce defect rate, reduce energy cost, or improve machine health slightly.
+* Add realistic dependencies:
+o If Processing Unit has issues, defect rate increases.
+o If Packaging Machine has issues, dispatch output decreases.
+o If Quality Vision Scanner has issues, rejected/accepted count becomes less reliable.
+o If Feeder has issues, entire line slows down.
+o If Dispatch Conveyor has issues, finished goods pile up.
+Charts:
+Use simple custom charts with HTML/CSS/JS only:
+* Mini line chart for production output.
+* Mini line chart for defect rate.
+* Bar chart for machine health.
+* Energy usage bar.
+No external chart library.
+Important UX details:
+* The dashboard should feel alive.
+* Use animations but do not make it too distracting.
+* Buttons should clearly change the simulation.
+* Show toast notifications when AI finds a problem or optimization is applied.
+* Add a small “AI Reasoning” modal or expandable card that explains why the AI made a recommendation.
+* Add a “Business Impact” card showing:
+o Downtime avoided
+o Defects prevented
+o Energy saved
+o Estimated monthly savings
+Content tone:
+The text should sound like a real enterprise AI product:
+* “Predictive maintenance”
+* “Bottleneck detection”
+* “Anomaly detection”
+* “Energy load shifting”
+* “Computer vision quality inspection”
+* “Autonomous optimization”
+* “Factory digital twin”
+Deliverables:
+* Create one file: index.html
+* The file must include:
+o HTML structure
+o CSS styling
+o JavaScript simulation logic
+* Include comments explaining major parts of the JS logic.
+* At the end, explain how to run it locally.
+Acceptance criteria:
+* Opening index.html should show a complete dashboard.
+* Machines should animate.
+* Metrics should change live.
+* Buttons should work.
+* Fault injection should visibly affect the factory.
+* AI optimization should visibly improve metrics.
+* Event logs and recommendations should update dynamically.
+* The design should look like a professional startup demo.
+Make the final result impressive enough that I can show it as a prototype/demo of an AI Factory Autopilot startup idea.
+
