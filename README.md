@@ -8,11 +8,7 @@ This repository is a one-shot AI generation test using **gpt-5.6-terra ultra fas
 
 [Open Factory Autopilot](https://neeleshgadi.github.io/ai_factory_sim/)
 
-## Preview
-
-![Factory Autopilot dashboard preview](assets/factory-autopilot-preview.png)
-
-## Demo GIF
+## Demo
 
 ![Factory Autopilot animated demo](assets/factory-autopilot-demo.gif)
 
