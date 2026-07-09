@@ -2,7 +2,7 @@
 
 AI Operating System for Self-Optimizing Factories
 
-This repository is a one-shot AI generation test. I gave the model a single prompt and generated a complete standalone HTML/CSS/JavaScript simulation in one pass.
+This repository is a one-shot AI generation test using **gpt-5.6-terra ultra fast**. I gave the model a single prompt and generated a complete standalone HTML/CSS/JavaScript simulation in one pass.
 
 ## What This Is
 
@@ -46,7 +46,7 @@ No installation is required.
 
 ## Why I Made This
 
-This was created as a fast AI capability test: one prompt, one shot, one complete browser-based simulation.
+This was created as a fast AI capability test of **gpt-5.6-terra ultra fast**: one prompt, one shot, one complete browser-based simulation.
 
 The goal was to see how much of a polished product-style frontend demo could be generated from a single detailed instruction.
 
